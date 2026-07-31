@@ -1,0 +1,10 @@
+What exact conditions trigger the reset algorithm for the estimated pseudo-partial derivative parameter $\hat{\Theta}_i(t)$ in Equation (4)?
+
+According to Table I and Section IV, what are the exact initial positions ($p_i$) and velocities ($v_i$) assigned to the leader vehicle and the four follower vehicles at the start of the simulation? 
+
+ In Equation (1), what specific nonlinear function $f_i(v_i(t))$ is used to represent vehicle dynamics, and what physical parameters does it include?
+
+  According to Theorem 1, what is the exact mathematical expression for the upper bound region to which the tracking error $e_i(t)$ converges in finite time?
+
+  How is the leader vehicle's velocity profile $v_0(t)$ defined piecewise across the 0 to 50-second time interval in Section IV?
+  
